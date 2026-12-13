@@ -64,5 +64,5 @@ Per-class results of the final model on the 551 test photos (56 mistakes):
 
 ## How to report problems
 
-\[contact email:krishkush1407@gamil.com or GitHub issues link:krishkush1407-web]
+\[contact email:krishkush1407@gamil.com or GitHub issues link:https://github.com/krishkush1407-web/flower-identifier/issues]
 
